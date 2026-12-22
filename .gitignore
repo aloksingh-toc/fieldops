@@ -1,0 +1,30 @@
+﻿# Java / Spring Boot / Maven
+target/
+*.jar
+*.war
+*.class
+
+# Secrets & Local Config
+.env
+.env.local
+application-local.properties
+application-local.yml
+
+# Eclipse / IDEs
+.classpath
+.project
+.settings/
+.metadata/
+.idea/
+*.iml
+.vscode/
+
+# React / Node
+node_modules/
+dist/
+build/
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
